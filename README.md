@@ -5,7 +5,8 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ---
-
+## Architecture Diagram
+(./architecture/Architecture%20Diagram.jpg)
 ## 📺 Video Walkthrough
 
 ✨ **[Click here to watch the full project walkthrough on YouTube](https://www.youtube.com/watch?v=xaZf9MC0LNm3bmZi)** ✨
