@@ -6,7 +6,7 @@
 
 ---
 ## Architecture Diagram
-(./architecture/Architecture%20Diagram.jpg)
+![FinOps Architecture](./architecture/Architecture%20Diagram.jpg)
 ## 📺 Video Walkthrough
 
 ✨ **[Click here to watch the full project walkthrough on YouTube](https://www.youtube.com/watch?v=xaZf9MC0LNm3bmZi)** ✨
